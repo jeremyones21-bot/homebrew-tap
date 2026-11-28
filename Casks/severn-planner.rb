@@ -1,6 +1,6 @@
 cask "severn-planner" do
-  version "0.1.68,75"
-  sha256 "31226da6e3d6f43d97bd4bb7a3e2f7f8e65feb03a4e69f30b06125c846337e68"
+  version "0.1.69,76"
+  sha256 "4ea524438bd84694cc7b72f40386e53a3ac38ad17dc1a857f0787ac30163c4b7"
 
   url "https://www.severnplanner.com/mac/Severn-Planner-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Severn Planner"
